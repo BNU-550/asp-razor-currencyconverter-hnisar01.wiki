@@ -25,11 +25,18 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 ## Question 3 (2 markS)
 
 Explain the difference between client-side code and server-side code.
+The difference between client side code and server side code is who they are working for.
+The client side always works for the client as what the clients needs are the code will work
+for that as if 
 
 [INSERT ANSWER HERE]
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
+The purpose of a database in a web application is to store, receive and process data from the web application
+so it can be used to fit the user's needs. Such as a database can be used to store details from the user as
+later on they can be used quicker, furthermore when a user registers on an account in a web application the database
+stores that users details and will keep a record of what they do so the web application can fit the users needs.
 
 [INSERT ANSWER HERE]
 
