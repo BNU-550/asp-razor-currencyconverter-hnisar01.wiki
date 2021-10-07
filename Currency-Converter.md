@@ -47,4 +47,16 @@ stores that users details and will keep a record of what they do so the web appl
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
 
-[INSERT ANSWER HERE]
+[Web forms are pages that include information/data. These forms are 
+brought up by the framework of the server which is usually
+made up of HMTL. Razor pages are more modernised web pages that are configured from C#
+
+DIFFERENCES
+
+SIMILARITIES
+A similarity that I found between Razor Pages and Web Forms is that they both use page directives
+
+APPROPRIATE
+The first reason for why Razor Pages are more appropriate for modern web application
+development is that it supports cross platforms so no matter if you code on windows
+it will be able to be supported by a Mac as well.]
