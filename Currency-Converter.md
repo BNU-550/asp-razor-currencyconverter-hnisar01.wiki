@@ -25,20 +25,24 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 ## Question 3 (2 markS)
 
 Explain the difference between client-side code and server-side code.
-The difference between client side code and server side code is who they are working for.
-The client side always works for the client as what the clients needs are the code will work
-for that as if 
 
-[INSERT ANSWER HERE]
+[The difference between client side code and server side code is who they are working for.
+The client side is code that runs on the clients device as the client side code is usually called
+the front end as it mainly refers to the part of the application the users can interact with. The server side
+code works behind the scenes of the web application that why it is referred as the back end and the back end code
+mainly helps the client to interact with the actual application as when a client needs the web application
+to work the server side code works in the back to retrieve the task that needs to be performed and gives it to 
+the application. Furthermore, the main difference client side code and server side code is that client side mainly focuses
+on what the user needs to see and the server side code mainly focuses on what the client wants.]
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
-The purpose of a database in a web application is to store, receive and process data from the web application
+
+
+[The purpose of a database in a web application is to store, receive and process data from the web application
 so it can be used to fit the user's needs. Such as a database can be used to store details from the user as
 later on they can be used quicker, furthermore when a user registers on an account in a web application the database
-stores that users details and will keep a record of what they do so the web application can fit the users needs.
-
-[INSERT ANSWER HERE]
+stores that users details and will keep a record of what they do so the web application can fit the users needs.]
 
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
