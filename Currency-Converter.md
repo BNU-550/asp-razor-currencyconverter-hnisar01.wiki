@@ -53,9 +53,15 @@ Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET C
 made up of HMTL. Razor pages are more modernised web pages that are configured from C#
 
 DIFFERENCES:
+
 ASP.NET CORE RAZOR PAGES can be built on macOS and Linux giving it that bigger of an area to work on rather than ASP.NET WEB FORMS that can only be built on Windows. In addition, another major difference between the 2 is that Razor pages can have multiple versions per machine whereas web forms can only have one version per machine. A similarity but a difference between the 2 is that web forms can only use .NET framework runtime whereas razor pages can choose to either use the same runtime or .NET core runtime.
 
 SIMILARITIES:
+
 ASP.NET CORE RAZOR PAGES AND ASP.NET WEB FORMS have the similarity that they are both built for Windows and can be both be built by Visual Studio using either C# or F#. A similarity that I found between Razor Pages and Web Forms is that they both use page directives
 
-APPROPRIATE
+APPROPRIATE:
+
+There are many reasons why razor pages are more appropriate for modern web application development, but I will only go through some of them. A big reason why razor pages are more appropriate than web forms is because razor pages can be run of operating systems such as Linux and Mac whereas web forms only use Windows this allows potential to add ideas and functions from different operating systems while being able to perform the same on each. 
+Developing razor pages comes with the use of Visual Studio and this software allows for errors and solutions to be shown before running the application/program this is appropriate for modern web application development due to the fact that if a user generates a program and runs it for a few weeks and comes to the finalisation stage and hands in errors they will lose marks or get fired in the world of business. This function comes into the use that every time before you run the application you will find that visual studio tells you what the errors are the solutions before continuing allowing for efficient work use that does not let you go on with many errors and having to come back from the end to solve them.
+
