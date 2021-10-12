@@ -51,10 +51,10 @@ Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET C
 brought up by the framework of the server which is usually
 made up of HMTL. Razor pages are more modernised web pages that are configured from C#
 
-DIFFERENCES
+DIFFERENCES:
 ASP.NET CORE RAZOR PAGES can be built on macOS and Linux giving it that bigger of an area to work on rather than ASP.NET WEB FORMS that can only be built on Windows. In addition, another major difference between the 2 is that Razor pages can have multiple versions per machine whereas web forms can only have one version per machine. A similarity but a difference between the 2 is that web forms can only use .NET framework runtime whereas razor pages can choose to either use the same runtime or .NET core runtime.
 
-SIMILARITIES
+SIMILARITIES:
 ASP.NET CORE RAZOR PAGES AND ASP.NET WEB FORMS have the similarity that they are both built for Windows and can be both be built by Visual Studio using either C# or F#. A similarity that I found between Razor Pages and Web Forms is that they both use page directives
 
 APPROPRIATE
