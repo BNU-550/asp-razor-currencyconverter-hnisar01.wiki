@@ -22,7 +22,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
-## Question 3 (2 markS)
+## Question 3 (2 marks)
 
 Explain the difference between client-side code and server-side code.
 
@@ -49,8 +49,7 @@ stores that users details and will keep a record of what they do so the web appl
 ## Question 5 (4 marks)
 Discuss the differences and similarities between ASP.NET Web Forms and ASP.NET Core Razor pages and explain why Razor Pages is more appropriate for modern web application development compared to Web Forms (Include at least 2 references and write at least 200 words)
 
-[Web forms are pages that include information/data. These forms are 
-brought up by the framework of the server which is usually
+[Web forms are pages that include information/data. These forms are brought up by the framework of the server which is usually
 made up of HMTL. Razor pages are more modernised web pages that are configured from C#
 
 DIFFERENCES:
