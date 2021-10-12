@@ -33,7 +33,9 @@ code works behind the scenes of the web application that why it is referred as t
 mainly helps the client to interact with the actual application as when a client needs the web application
 to work the server side code works in the back to retrieve the task that needs to be performed and gives it to 
 the application. Furthermore, the main difference client side code and server side code is that client side mainly focuses
-on what the user needs to see and the server side code mainly focuses on what the client wants.]
+on what the user needs to see and the server side code mainly focuses on what the client wants.
+
+The difference between Client side and Server side is that Client side is executed by the client browser whereas the server side is executed on the server. They both have entirely different uses Client side validates data entered into forms on the other hand Server side generates dynamic web pages. A major difference is where they work as the server usually works behind the scenes and handles all the requests and the client side handles everything that is displayed so the response of the requests.]
 
 ## Question 4 (2 marks)
 What is the purpose of a database in a web application?
