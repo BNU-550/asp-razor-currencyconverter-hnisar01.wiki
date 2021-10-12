@@ -18,7 +18,7 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+*[https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/Pages/Converter.cshtml]*
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
