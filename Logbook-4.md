@@ -8,21 +8,29 @@
 5. What is a pull request
 6. What is an Issue
 
-[INSERT ANSWER HERE]
+[1. Git is a control system that allows users to track changes they have made to files.
+ 2. Committing in git is the process that allows the user to save the changes they have made to the files, pushing is the process that sends up the
+recent changes you have made to github, pulling is the process that allows the user to get changes that have been made to the file.
+3. A clone allows the user to make a duplicate of the code that also allows the user to pull, commit and push any changes that will be made.
+4. A branch is what it exactly sounds like it is like a branch of a tree it is an expansion of the main code that can be tracked independently
+5. A pull request is a request that asks the owner of the master repo to pull from your own repo so that the work can be shared.
+6. An issue is where the issues that have come up will be recorded and can be shared with others so that others can either help or be prepared.]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
 
-[INSERT ANSWER HERE]
+[Code minification is the process that allows users to get rid of redundant code that is repeated many times, get rid of white spaces in their code
+in addition with shortening names. This is useful as it reduces load time as less code needs to be built.]
 
 ## Question 3 (4 marks) – Explain what Bootstrap is 
 Why it is useful for building web interface layouts. How many columns is the bootstrap grid system based on?
 
-[INSERT ANSWER HERE]
+[Bootstrap are templates of reusable data which are written in CSS, HTML and JavaScript. Bootstrap is useful for building web interface layouts 
+as it usually provides code for templates of buttons, navigation and forms so it already sets up the website and all you need to do is run it and as some additional code of your own. The bootstrap grid system is based on 12 columns. ]
 
 ## Question 4 (2 mark) – User Sign Up and Login
 Explain why it would not be advantageous to build your own user registration and login system from scratch within ASP.net. What system already exists for this type of functionality?
 
-[INSERT ANSWER HERE]
+[. ]
 
 ## Question 5 (2 marks) – What does the question mark (?) in the following method declaration mean?
 
