@@ -9,11 +9,16 @@
 6. What is an Issue
 
 [1. Git is a control system that allows users to track changes they have made to files.
- 2. Committing in git is the process that allows the user to save the changes they have made to the files, pushing is the process that sends up the
+
+2. Committing in git is the process that allows the user to save the changes they have made to the files, pushing is the process that sends up the
 recent changes you have made to github, pulling is the process that allows the user to get changes that have been made to the file.
+
 3. A clone allows the user to make a duplicate of the code that also allows the user to pull, commit and push any changes that will be made.
+
 4. A branch is what it exactly sounds like it is like a branch of a tree it is an expansion of the main code that can be tracked independently
+
 5. A pull request is a request that asks the owner of the master repo to pull from your own repo so that the work can be shared.
+
 6. An issue is where the issues that have come up will be recorded and can be shared with others so that others can either help or be prepared.]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
