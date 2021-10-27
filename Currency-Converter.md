@@ -10,7 +10,7 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 [https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/Pages/Index.cshtml](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01)
 
-![No Name Message](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/Noname.JPG)
+![No Name Message](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/Noname.JPG )
 
 ![Name Registered](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/registered.JPG)
 
