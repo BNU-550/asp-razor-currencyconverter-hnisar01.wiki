@@ -12,7 +12,7 @@ is entered.
 
 ![No Name Message](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/Noname.JPG)
 
-![No Name Message](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/Noname.JPG)
+![Name Registered](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/registered.JPG)
 
 ## Task 2 (4 marks)
 
@@ -20,7 +20,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 *[https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/Pages/Converter.cshtml]*
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+![Currency Converter](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/registered.JPG)
 
 ## Question 3 (2 marks)
 
