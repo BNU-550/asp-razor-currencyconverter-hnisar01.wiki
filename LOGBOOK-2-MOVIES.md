@@ -8,10 +8,7 @@ ASP.NET Core 5.0 Razor Pages Movies Tutorial
 
 Provide suitable evidence in the form of screenshots that you have:
 
-1. Successfully created a Razor Pages App
-2. Added a model
-3. Scaffolded the model 
-4. Added your 3 favourite movies
+Added your 3 favourite movies
 
 Screenshot your code and working UI where appropriate
 
@@ -53,8 +50,9 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+[https://github.com/BNU-550/asp-razor-contoso-hnisar01]
+![Added 3 Students](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/contosostudents.JPG)
+
 
 ## Task 4 MVC Contoso (10 marks)
 
