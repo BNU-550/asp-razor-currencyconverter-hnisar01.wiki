@@ -3,7 +3,8 @@
  
 Research and explain what ASP.NET Scaffolding is and why it is useful
 
-[INSERT ANSWER HERE]
+[Scaffolding is the process when the software creates the CRUD classes that allow create, read, update and delete
+for a specific model ]
 
 ## Task 3 (20 marks) – Create, Read, Update and Delete
 
