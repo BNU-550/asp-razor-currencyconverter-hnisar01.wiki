@@ -50,8 +50,22 @@ Explain why it would not be advantageous to build your own user registration and
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
 a) Explain the different roles of Models, Views, and Controllers in the MVC paradigm. 
+
+[The models hold/manages the data that will be used on the front end of the application, views will manage how the front end will be laid out, and 
+Controllers handle the flow of the model to the view as if anything changes in the model it will be update by the controller into the view.]
+
 b) Where should your business logic predominantly reside (Models, Views, or Controllers)?
+
+[It should be held in the controller]
+
 c) Can you use C# code in your Views? (yes/no – and then explain)
+
+[Yes, the reason you can use C# code is because you can also have extensions from the normal views as the CSHTML files which include C# code.]
+
 d) Explain the MVVM design pattern used by Razor Pages
+
+[The MVVM design pattern helps to layout code it is used when presentations and models are shared in the same layer, it works by 
+generating three different pieces that help to organise information. It gets separated into models which handle the data,
+the view which displays everything on the front end and view models which take data from the model and represent it into data that can be view ]
 
 [INSERT ANSWERS HERE]
