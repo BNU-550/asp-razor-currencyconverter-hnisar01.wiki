@@ -12,7 +12,7 @@ Added your 3 favourite movies
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[Razor Movies](https://github.com/BNU-550/asp-mvc-movies-hnisar01)
 
 ![Added 3 Movies](https://github.com/BNU-550/asp-mvc-movies-hnisar01/blob/master/wwwroot/images/add%203%20movies.JPG)
 
@@ -28,7 +28,7 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[MVC Movies](https://github.com/BNU-550/asp-razor-movies-hnisar01)
 ![Added 3 Movies](https://github.com/BNU-550/asp-razor-movies-hnisar01/blob/master/wwwroot/images/mvc%20movies.JPG)
 
 ## Task 3 Razor Pages Contoso (10 marks)
@@ -47,7 +47,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[https://github.com/BNU-550/asp-razor-contoso-hnisar01]
+[Razor Contoso](https://github.com/BNU-550/asp-razor-contoso-hnisar01)
 ![Added Students](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/contosostudents.JPG)
 
 
@@ -67,7 +67,7 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
+[MVC Contoso](https://github.com/BNU-550/asp-mvc-contoso-hnisar01)
 ![Added Students](https://github.com/BNU-550/asp-mvc-contoso-hnisar01/blob/master/wwwroot/images/student%20names.JPG)
 
 ## Question 5 (1 mark)
