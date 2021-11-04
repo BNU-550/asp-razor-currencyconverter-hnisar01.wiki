@@ -92,11 +92,11 @@ a database
 
 The code first approach allows users to code classes and properties that trace to already generated columns and tables. ]
 
-The code first approach differs from model and database as it is the only one between the three that does not use entity framework,
+All three differ from each other in many ways, as database first gets the code using a database which has already been made, model first would write the C# code first and the asp framework generates from that code, 
 
 
 ## Question 7 (2 mark): 
 
 Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tutorial (from Task 1)?
 
-[Code First]
+[Model First]
