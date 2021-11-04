@@ -45,7 +45,7 @@ Explain why it would not be advantageous to build your own user registration and
 }
 ```
 
-[This means the int is nullible/null]
+[This means the int is nullable/null]
 
 ## Question 6 (8 marks) – demonstrate your understanding of MVC
 
