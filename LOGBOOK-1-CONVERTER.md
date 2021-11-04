@@ -8,7 +8,7 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
-[https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/Pages/Index.cshtml](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01)
+[Currency Converter](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01)
 
 ![No Name Message](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/Noname.JPG )
 
@@ -18,7 +18,7 @@ is entered.
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
 
-*[https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/Pages/Converter.cshtml]*
+[Currency Converter](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01)
 
 ![Currency Converter](https://github.com/BNU-550/asp-razor-currencyconverter-hnisar01/blob/master/images/currency.JPG)
 
