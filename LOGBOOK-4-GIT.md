@@ -68,4 +68,3 @@ d) Explain the MVVM design pattern used by Razor Pages
 generating three different pieces that help to organise information. It gets separated into models which handle the data,
 the view which displays everything on the front end and view models which take data from the model and represent it into data that can be view ]
 
-[INSERT ANSWERS HERE]
