@@ -24,15 +24,12 @@ Complete Step 1-2 of the ASP.NET Core MVC Movies tutorial here:
 ASP.NET Core 5.0 MVC Movies Tutorial
 
 Provide suitable evidence in the form of screenshots that you have:
-1. Created an MVC App
-2. Added and model
-3. Scaffolded a model
-4. Added your three favourite movies
+1. Added your three favourite movies
 
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![Added 3 Movies](https://github.com/BNU-550/asp-razor-movies-hnisar01/blob/master/wwwroot/images/mvc%20movies.JPG)
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
