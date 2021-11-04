@@ -48,7 +48,7 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [https://github.com/BNU-550/asp-razor-contoso-hnisar01]
-![Added 3 Students](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/contosostudents.JPG)
+![Added Students](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/contosostudents.JPG)
 
 
 ## Task 4 MVC Contoso (10 marks)
@@ -68,7 +68,7 @@ Use test data where the first five student names are people you know.
 Screenshot your code and working UI where appropriate
 
 [INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+![Added Students](https://github.com/BNU-550/asp-mvc-contoso-hnisar01/blob/master/wwwroot/images/student%20names.JPG)
 
 ## Question 5 (1 mark)
 
