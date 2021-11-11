@@ -14,7 +14,8 @@ for a specific model ]
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+[Razor Contoso](https://github.com/BNU-550/asp-razor-contoso-hnisar01)
+![All student details](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/all%20together%20details.JPG )
 
 ## Task 3 (4 marks) Overposting
 
