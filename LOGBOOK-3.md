@@ -27,9 +27,9 @@ Complete all the steps outlined on the ASP.NET Contoso tutorial third step here:
 
 Provide evidence for the following in the form of screenshots:
 
--	Sorting students
--	Searching or filtering students
+![sorting/filtering students](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/sorting.JPG )
+![searching for student](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/searching.JPG )
 -	Paging the student results
--	Student statistics page
+![student statistics](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/statistics.JPG )
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+[Razor Contoso](https://github.com/BNU-550/asp-razor-contoso-hnisar01)
