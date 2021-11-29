@@ -4,7 +4,7 @@
 
 Complete the steps outlined on the ASP.NET Razor Pages tutorial – steps 4-5:
 
-[Migrations](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/migrations.JPG)
+![Migrations](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/migrations.JPG)
 •	Create a complex data model
 
 Provide evidence of the following in the form of screenshots:
