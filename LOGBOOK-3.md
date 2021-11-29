@@ -19,7 +19,15 @@ their enrolled course details on the one page/view
 
 ## Task 3 (4 marks) Overposting
 
-Explain what over posting is and how to protect against it.
+Overposting is an attack on a website that interprets model binding to a request, used to set values on a server that the
+developer did not expect. Such as if you have an input that if the user inputs something which = true let the application continue
+however a malicious user can set it to false allowing the application be a fallen victim to overposting. The way to protect against this is:
+Using a bindattribute on an action method
+Use editable or BindNever on the model
+Use many models
+Use a base class
+Use ModelMetadateTypeAttribute
+
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
