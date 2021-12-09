@@ -26,3 +26,7 @@ Complex data model:
 ![seeded data](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/logbook%205.JPG)
 ![updated, deleted and new](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/everything%20logbook%205.JPG)
 ![dropped database](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/dropped%20database.JPG)
+![new screenshot](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/logbook%205%20new%202.JPG)
+![new screenshot](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/logbook%205%20new%203.JPG)
+![new screenshot](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/logbook%205%20new%204.JPG)
+![new screenshot](https://github.com/BNU-550/asp-razor-contoso-hnisar01/blob/master/wwwroot/Images/logbook%205%20new.JPG)
